@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tra cứu kiến thức Hóa học 12 dạng flip-book: tìm kiếm nhanh, công thức rõ ràng, kiến thức mở rộng." />
+    <title>Hóa học 12 | Tra cứu Flip-book</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body class="app">
+    <header class="app__header">
+      <nav class="topbar" aria-label="Điều hướng chính">
+        <div class="topbar__brand" aria-label="Trang chủ">
+          <span class="topbar__logo" aria-hidden="true">H12</span>
+          <span class="topbar__title">Tra cứu Hóa học 12</span>
+        </div>
+
+        <form class="topbar__search" role="search" aria-label="Tìm kiếm bài học">
+          <label class="topbar__searchLabel" for="q">Tìm nhanh</label>
+          <input
+            class="topbar__searchInput"
+            id="q"
+            name="q"
+            type="search"
+            inputmode="search"
+            autocomplete="off"
+            placeholder="Ví dụ: Sắt, tráng bạc, polime, este..."
+          />
+          <button class="topbar__searchClear" type="button" data-action="clear-search" aria-label="Xóa tìm kiếm">
+            ×
+          </button>
+        </form>
+
+        <div class="topbar__actions">
+          <button class="topbar__iconBtn" type="button" data-action="toggle-bookmarks" aria-pressed="false" title="Lọc theo Bookmark">
+            <span class="topbar__icon" aria-hidden="true">🔖</span>
+            <span class="topbar__iconText">Bookmark</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="app__main">
+      <article class="book" aria-label="Sách tra cứu">
+        <header class="book__header">
+          <section class="book__meta" aria-label="Thông tin hiển thị">
+            <p class="book__breadcrumb" id="breadcrumb">Chọn một bài học để bắt đầu.</p>
+            <p class="book__hint" id="hint">Mẹo: gõ từ khóa để lọc theo thời gian thực.</p>
+          </section>
+          <section class="book__nav" aria-label="Điều hướng lật trang">
+            <button class="book__navBtn" type="button" data-action="prev" aria-label="Trang trước">
+              ←
+            </button>
+            <button class="book__navBtn" type="button" data-action="next" aria-label="Trang sau">
+              →
+            </button>
+          </section>
+        </header>
+
+        <section class="book__spread" aria-label="Cuốn sách mở">
+          <section class="book__page book__page--left" aria-label="Mục lục">
+            <header class="pageHeader">
+              <h2 class="pageHeader__title">Danh mục chương</h2>
+              <p class="pageHeader__subtitle">Chọn chương/bài hoặc tìm kiếm ở thanh trên.</p>
+            </header>
+
+            <nav class="toc" aria-label="Danh mục bài học">
+              <section class="toc__panel" aria-label="Danh sách chương">
+                <ul class="toc__chapters" id="chapters"></ul>
+              </section>
+
+              <section class="toc__panel" aria-label="Kết quả tìm kiếm">
+                <header class="toc__panelHeader">
+                  <h3 class="toc__panelTitle">Kết quả</h3>
+                  <p class="toc__panelMeta" id="resultsMeta">Nhập từ khóa để xem kết quả.</p>
+                </header>
+                <ul class="toc__results" id="results" aria-live="polite"></ul>
+              </section>
+            </nav>
+          </section>
+
+          <section class="book__page book__page--right" aria-label="Nội dung bài học">
+            <header class="pageHeader">
+              <h2 class="pageHeader__title" id="lessonTitle">Nội dung</h2>
+              <div class="pageHeader__tools">
+                <button class="pageHeader__toolBtn" type="button" data-action="toggle-bookmark" aria-pressed="false">
+                  <span class="pageHeader__toolIcon" aria-hidden="true">🔖</span>
+                  <span class="pageHeader__toolText">Đánh dấu</span>
+                </button>
+              </div>
+            </header>
+
+            <section class="content" id="content" aria-label="Chi tiết bài học">
+              <section class="content__empty" id="emptyState">
+                <p class="content__emptyTitle">Chưa có bài học nào được mở.</p>
+                <p class="content__emptyText">Hãy chọn một bài ở trang trái hoặc tìm kiếm theo từ khóa.</p>
+              </section>
+            </section>
+          </section>
+        </section>
+      </article>
+    </main>
+
+    <footer class="app__footer">
+      <section class="footer">
+        <p class="footer__text">
+          Dữ liệu mẫu phục vụ tra cứu nhanh. Bạn có thể mở rộng trong <code>assets/data/chem12.json</code>.
+        </p>
+      </section>
+    </footer>
+
+    <script type="application/json" id="kb-fallback">
+      [
+        {
+          "id": "este-dinh-nghia-phan-loai",
+          "chapter": "Este – Lipit",
+          "topic": "Este: định nghĩa, danh pháp, phân loại",
+          "core_content": [
+            "Este là sản phẩm của phản ứng giữa axit cacboxylic và ancol (thường có xúc tác H2SO4 đặc, đun nóng).",
+            "Công thức chung (este đơn chức no mạch hở): CnH2nO2 (n ≥ 2).",
+            "Danh pháp: tên gốc hiđrocacbon (ancol) + tên gốc axit (đuôi -at). Ví dụ: etyl axetat."
+          ],
+          "formulas": ["RCOOR'", "CnH2nO2 (n≥2)"],
+          "extended_knowledge": [
+            "Một số este có mùi thơm (hương liệu). Tuy nhiên không phải mọi chất có mùi thơm đều là este.",
+            "Khi nhận diện trong bài tập, chú ý bậc của ancol (R') và số nhóm -COO- để suy ra số liên kết π, số O."
+          ],
+          "keywords": ["este", "danh pháp", "gốc axit", "gốc ancol"]
+        }
+      ]
+    </script>
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>

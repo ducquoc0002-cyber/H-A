@@ -1,0 +1,124 @@
+[
+  {
+    "id": "este-dinh-nghia-phan-loai",
+    "chapter": "Este – Lipit",
+    "topic": "Este: định nghĩa, danh pháp, phân loại",
+    "core_content": [
+      "Este là sản phẩm của phản ứng giữa axit cacboxylic và ancol (thường có xúc tác H2SO4 đặc, đun nóng).",
+      "Công thức chung (este đơn chức no mạch hở): CnH2nO2 (n ≥ 2).",
+      "Danh pháp: tên gốc hiđrocacbon (ancol) + tên gốc axit (đuôi -at). Ví dụ: etyl axetat."
+    ],
+    "formulas": ["RCOOR'", "CnH2nO2 (n≥2)"],
+    "extended_knowledge": [
+      "Một số este có mùi thơm (hương liệu). Tuy nhiên không phải mọi chất có mùi thơm đều là este.",
+      "Khi nhận diện trong bài tập, chú ý bậc của ancol (R') và số nhóm -COO- để suy ra số liên kết π, số O."
+    ],
+    "keywords": ["este", "danh pháp", "gốc axit", "gốc ancol"]
+  },
+  {
+    "id": "este-thuy-phan-xa-phong-hoa",
+    "chapter": "Este – Lipit",
+    "topic": "Thủy phân este – phản ứng xà phòng hóa",
+    "core_content": [
+      "Thủy phân trong môi trường axit: phản ứng thuận nghịch, tạo axit + ancol.",
+      "Xà phòng hóa (môi trường kiềm): phản ứng một chiều, tạo muối + ancol.",
+      "Với chất béo (triglixerit), xà phòng hóa tạo glixerol và muối natri/kali của axit béo."
+    ],
+    "formulas": [
+      "RCOOR' + H2O ⇌ RCOOH + R'OH (H+)",
+      "RCOOR' + NaOH → RCOONa + R'OH",
+      "(RCOO)3C3H5 + 3NaOH → C3H5(OH)3 + 3RCOONa"
+    ],
+    "extended_knowledge": [
+      "Trong bài toán hiệu suất, thủy phân axit thường phải xét cân bằng; xà phòng hóa thì không.",
+      "Xà phòng là muối Na/K của axit béo mạch dài; chất giặt rửa tổng hợp thường là muối sunfonat."
+    ],
+    "keywords": ["thủy phân", "xà phòng hóa", "NaOH", "KOH", "muối"]
+  },
+  {
+    "id": "glucozo-phan-ung-trang-bac",
+    "chapter": "Cacbohiđrat",
+    "topic": "Glucozơ và phản ứng tráng bạc",
+    "core_content": [
+      "Glucozơ là monosaccarit, có nhóm -CHO ở dạng mạch hở nên có tính khử.",
+      "Trong thuốc thử Tollens (AgNO3/NH3), glucozơ khử Ag+ tạo Ag kim loại (bạc bám thành ống nghiệm).",
+      "Glucozơ phản ứng với Cu(OH)2 ở nhiệt độ thường tạo dung dịch xanh lam (phức)."
+    ],
+    "formulas": [
+      "C6H12O6",
+      "R-CHO + 2[Ag(NH3)2]+ + 3OH− → R-COO− + 2Ag↓ + 4NH3 + 2H2O"
+    ],
+    "extended_knowledge": [
+      "Không chỉ glucozơ mới tráng bạc: fructozơ cũng tráng bạc do chuyển hóa trong môi trường bazơ.",
+      "Mẹo nhanh: số mol Ag tạo ra thường gấp 2 lần số mol nhóm -CHO (hoặc tương đương)."
+    ],
+    "keywords": ["glucozo", "tráng bạc", "AgNO3", "NH3", "andehit"]
+  },
+  {
+    "id": "saccarozo-tinh-bot",
+    "chapter": "Cacbohiđrat",
+    "topic": "Saccarozơ, tinh bột và xenlulozơ (tóm tắt so sánh)",
+    "core_content": [
+      "Saccarozơ là đisaccarit (không có nhóm -CHO tự do) nên không tráng bạc.",
+      "Tinh bột và xenlulozơ đều là polisaccarit của glucozơ nhưng cấu trúc liên kết khác nhau.",
+      "Tinh bột phản ứng với I2 tạo màu xanh tím; xenlulozơ không cho màu đặc trưng này."
+    ],
+    "formulas": ["C12H22O11", "(C6H10O5)n"],
+    "extended_knowledge": [
+      "Thủy phân tinh bột: (C6H10O5)n + nH2O → nC6H12O6 (H+, t° hoặc enzym).",
+      "Xenlulozơ là nguyên liệu sản xuất giấy; dẫn xuất (nitroxenlulozơ) dùng làm thuốc súng không khói."
+    ],
+    "keywords": ["saccarozo", "tinh bột", "xenlulozo", "thủy phân", "iod"]
+  },
+  {
+    "id": "polime-khai-niem-phan-loai",
+    "chapter": "Polime và vật liệu polime",
+    "topic": "Khái niệm polime – trùng hợp và trùng ngưng",
+    "core_content": [
+      "Polime là hợp chất có phân tử khối rất lớn, gồm nhiều mắt xích lặp lại.",
+      "Trùng hợp: từ monome có liên kết π (thường C=C) tạo polime không tách phân tử nhỏ.",
+      "Trùng ngưng: từ các monome có ≥2 nhóm chức, tạo polime và tách phân tử nhỏ (H2O, HCl...)."
+    ],
+    "formulas": [
+      "nCH2=CH2 → (−CH2−CH2−)n",
+      "nH2N-(CH2)6-NH2 + nHOOC-(CH2)4-COOH → [−NH-(CH2)6-NH-CO-(CH2)4-CO−]n + 2nH2O"
+    ],
+    "extended_knowledge": [
+      "Vật liệu polime gồm: chất dẻo, tơ, cao su, keo dán…; tính chất phụ thuộc cấu trúc mạch và mức độ liên kết ngang.",
+      "Trong bài tập, chú ý tính toán hệ số mắt xích \\(n\\) và khối lượng phân tử trung bình."
+    ],
+    "keywords": ["polime", "trùng hợp", "trùng ngưng", "mắt xích"]
+  },
+  {
+    "id": "dai-cuong-kim-loai",
+    "chapter": "Kim loại và hợp chất",
+    "topic": "Đại cương kim loại: tính chất và dãy điện hóa",
+    "core_content": [
+      "Kim loại có tính khử; trong phản ứng thường bị oxi hóa thành ion dương.",
+      "Dãy điện hóa giúp dự đoán chiều phản ứng giữa kim loại và ion kim loại khác.",
+      "Kim loại hoạt động mạnh (K, Na, Ca...) phản ứng mạnh với nước; kim loại kém hoạt động (Cu, Ag, Au...) không phản ứng với nước ở điều kiện thường."
+    ],
+    "formulas": ["M → Mn+ + ne−", "Fe + Cu2+ → Fe2+ + Cu"],
+    "extended_knowledge": [
+      "Trong bài toán điện phân, chú ý thứ tự phóng điện, bản chất anot/catot và hiện tượng cực.",
+      "Sai lầm hay gặp: nhầm lẫn giữa 'đứng trước' trong dãy điện hóa và 'mạnh hơn' trong mọi môi trường."
+    ],
+    "keywords": ["kim loại", "dãy điện hóa", "oxi hóa khử", "pin điện hóa"]
+  },
+  {
+    "id": "sat-va-hop-chat",
+    "chapter": "Kim loại và hợp chất",
+    "topic": "Sắt (Fe) và hợp chất – tính chất, oxit và muối",
+    "core_content": [
+      "Sắt có số oxi hóa phổ biến +2 và +3; Fe2+ dễ bị oxi hóa thành Fe3+ trong môi trường oxi hóa.",
+      "Gỉ sắt hình thành trong môi trường ẩm có O2 (ăn mòn điện hóa).",
+      "Fe(OH)2 kết tủa trắng xanh dễ hóa nâu do oxi hóa; Fe(OH)3 kết tủa nâu đỏ."
+    ],
+    "formulas": ["Fe → Fe2+ + 2e−", "4Fe(OH)2 + O2 + 2H2O → 4Fe(OH)3"],
+    "extended_knowledge": [
+      "Nhận biết Fe2+/Fe3+: dùng K3[Fe(CN)6] cho xanh Turnbull với Fe2+; dùng KSCN cho đỏ máu với Fe3+.",
+      "Ứng dụng: gang/thép; chú ý hàm lượng C và ảnh hưởng đến cơ tính."
+    ],
+    "keywords": ["sắt", "Fe", "Fe2+", "Fe3+", "gỉ sắt"]
+  }
+]
